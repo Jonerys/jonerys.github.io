@@ -2009,18 +2009,18 @@ var countries = {
         },
         properties: {
 			//id: 82,
-            name: 'Ультаренский Орден',
-			shortname: 'Ультарен',
+            name: 'Королевство Ангрен',
+			shortname: 'Ангрен',
 			ISO_3166_1_a2: 'Ae',
 			continent: CONTINENT_REBIRTH_EAST,
-			url: '14767',
-			capital: 'Ришаль',
-			leader: 'Гаррус фон Ришельдер',
-			government: 'Капитул',
+			url: '61991',
+			capital: 'Вольфурт',
+			leader: 'Дитрих II',
+			government: GOV_ABS_MONARCHY,
 			status: STATUS_MINOR,
-			player: USERS[NO_PLAYER],
+			player: USERS[KAISER],
 			flag: {
-				image: NO_FLAG
+				image: 'Flag_of_Angren.webp'
 			}
         }
     },
